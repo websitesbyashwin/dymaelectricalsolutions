@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DYMA Electrical Solutions | Qualified Electrician in Randburg, Gauteng</title>
+  <meta name="description" content="DYMA Electrical Solutions provides reliable, professional electrical services in Randburg, Gauteng. Installations, repairs, maintenance, lighting, and COCs." />
+  <meta name="keywords" content="Electrician Randburg, DYMA Electrical Solutions, Electrical Installations, Electrical Repairs, Electrical Maintenance, Lighting Randburg, COC Certificate of Compliance Gauteng" />
+  <meta name="author" content="DYMA Electrical Solutions" />
+
+  <!-- Google Fonts: OUTFIT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              blue: '#2526A8',
+              blueDark: '#171975',
+              blueDeep: '#12155C',
+              orange: '#F26A16',
+              orangeHover: '#DC5B0C',
+              charcoal: '#20242B',
+              footerDark: '#0C111D',
+              slate: '#4A5160',
+              surface: '#F4F6FA',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Outfit', sans-serif;
+      color: #20242B;
+      background-color: #FFFFFF;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Hero dark navy diagonal split overlay matching mockup */
+    @media (min-width: 1024px) {
+      .hero-diagonal-overlay {
+        background: linear-gradient(108deg, rgba(16, 22, 42, 0.96) 0%, rgba(16, 22, 42, 0.93) 47%, rgba(242, 106, 22, 0.28) 47.2%, rgba(242, 106, 22, 0.28) 48.2%, rgba(16, 22, 42, 0.22) 48.4%, rgba(16, 22, 42, 0.12) 100%);
+      }
+      .why-diagonal-bg {
+        background: linear-gradient(112deg, #1E229B 0%, #2526A8 73%, rgba(37, 38, 168, 0.65) 73.2%, rgba(242, 106, 22, 0.55) 76%, rgba(18, 21, 92, 0.45) 76.3%);
+      }
+    }
+
+    @media (max-width: 1023px) {
+      .hero-diagonal-overlay {
+        background: linear-gradient(180deg, rgba(16, 22, 42, 0.92) 0%, rgba(16, 22, 42, 0.84) 65%, rgba(16, 22, 42, 0.72) 100%);
+      }
+      .why-diagonal-bg {
+        background: linear-gradient(135deg, #1E229B 0%, #2526A8 100%);
+      }
+    }
+
+    /* Subtle About Us diagonal geometric watermark */
+    .about-geometric-bg {
+      background-color: #F6F8FC;
+      background-image: linear-gradient(135deg, #FFFFFF 0%, #F4F6FB 55%, #EBEEF7 55.2%, #F6F8FC 100%);
+    }
+
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid #F26A16;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body class="selection:bg-brand-orange selection:text-white">
+
+  <!-- =====================================================================
+       1. HEADER
+  ====================================================================== -->
+  <header class="relative z-50 w-full bg-white border-b border-gray-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Official DYMA Logo (Blue & Orange) -->
+        <a href="#home" class="flex items-center shrink-0" aria-label="DYMA Electrical Solutions Home">
+          <svg class="h-11 sm:h-12 w-auto" viewBox="0 0 360 122" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DYMA Electrical Solutions Official Logo">
+            <path d="M12 14H46C72.5 14 89 29.8 89 53C89 76.2 72.5 92 46 92H12V14ZM33.5 31.5V74.5H45.2C59.5 74.5 67.2 66.2 67.2 53C67.2 39.8 59.5 31.5 45.2 31.5H33.5Z" fill="#2526A8"/>
+            <path d="M92 14H116.5L131.5 41.5L120.5 60.5L92 14Z" fill="#2526A8"/>
+            <path d="M171 14H146.5L131.5 41.5L141.5 57.5L171 14Z" fill="#2526A8"/>
+            <path d="M137.5 23L106.5 64.5H127L117.5 103L153 56.5H131.5L137.5 23Z" fill="#F26A16"/>
+            <path d="M178 14H201.5L221 53.5L240.5 14H264V92H243V46.5L226.5 79.5H215.5L199 46.5V92H178V14Z" fill="#2526A8"/>
+            <path d="M303.5 14H324.5L354 92H331.5L325.8 75.5H302.2L296.5 92H274L303.5 14ZM307.6 58.8H320.4L314 39.2L307.6 58.8Z" fill="#2526A8"/>
+            <text x="12" y="114" fill="#2526A8" font-family="Outfit, sans-serif" font-weight="700" font-size="22.8" letter-spacing="4.6">Electrical Solutions</text>
+          </svg>
+        </a>
+
+        <!-- Desktop Center Navigation -->
+        <nav class="hidden md:flex items-center space-x-8" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link relative py-1.5 text-[15px] font-semibold text-brand-blue border-b-2 border-brand-orange transition-colors">Home</a>
+          <a href="#services" class="nav-link relative py-1.5 text-[15px] font-medium text-brand-charcoal hover:text-brand-blue transition-colors">Services</a>
+          <a href="#about" class="nav-link relative py-1.5 text-[15px] font-medium text-brand-charcoal hover:text-brand-blue transition-colors">About</a>
+          <a href="#why-choose-us" class="nav-link relative py-1.5 text-[15px] font-medium text-brand-charcoal hover:text-brand-blue transition-colors">Why Choose Us</a>
+          <a href="#contact" class="nav-link relative py-1.5 text-[15px] font-medium text-brand-charcoal hover:text-brand-blue transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right WhatsApp Pill Button & Mobile 3-Line Toggle -->
+        <div class="flex items-center space-x-3">
+          <a
+            href="https://wa.me/27827776255?text=Hi%20DYMA%20Electrical%20Solutions%2C%20I%20would%20like%20to%20enquire%20about%20your%20electrical%20services."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-brand-orange hover:bg-brand-orangeHover shadow-sm transition-colors"
+          >
+            <!-- Official WhatsApp Logo -->
+            <svg class="w-4 h-4 mr-2 fill-current shrink-0" viewBox="0 0 448 512" aria-hidden="true">
+              <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+            </svg>
+            <span>WhatsApp Us</span>
+          </a>
+
+          <!-- Standard 3-Line Hamburger Menu Button for Mobile -->
+          <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-xl text-brand-charcoal hover:bg-gray-100 border border-gray-200 transition-colors" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle Menu">
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 pt-3 pb-5 space-y-1.5 shadow-lg">
+      <a href="#home" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-semibold text-brand-blue bg-blue-50/70">Home</a>
+      <a href="#services" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-medium text-brand-charcoal hover:bg-gray-50">Services</a>
+      <a href="#about" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-medium text-brand-charcoal hover:bg-gray-50">About</a>
+      <a href="#why-choose-us" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-medium text-brand-charcoal hover:bg-gray-50">Why Choose Us</a>
+      <a href="#contact" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-medium text-brand-charcoal hover:bg-gray-50">Contact</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- =====================================================================
+         2. HERO SECTION (Dark Navy Left + Diagonal Split + Distribution Board)
+    ====================================================================== -->
+    <section class="relative bg-[#10162A] text-white overflow-hidden">
+      <!-- Background Distribution Board Photography -->
+      <img
+        src="https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1600&q=85"
+        alt="Electrical circuit breakers and color-coded distribution board wiring"
+        class="absolute inset-0 w-full h-full object-cover object-right"
+        onerror="this.onerror=null;this.src='https://placehold.co/1600x700/10162A/FFFFFF?text=DYMA+Electrical+Solutions';"
+      />
+      <!-- Diagonal Overlay matching the reference layout -->
+      <div class="absolute inset-0 hero-diagonal-overlay"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+        <div class="max-w-xl space-y-6">
+          <h1 class="text-4xl sm:text-5xl lg:text-[52px] font-extrabold leading-[1.12] tracking-tight text-white">
+            Professional<br />
+            Electrical Solutions<br />
+            <span class="text-brand-orange">You Can Trust.</span>
+          </h1>
+
+          <!-- Short Orange Accent Rule -->
+          <div class="w-12 h-1 bg-brand-orange rounded-full"></div>
+
+          <p class="text-base sm:text-lg text-gray-200 leading-relaxed max-w-md font-normal">
+            DYMA Electrical Solutions provides reliable, professional electrical services in Randburg, Gauteng.
+          </p>
+
+          <!-- Dual Pill CTAs: Solid Orange Call Now & Outlined White WhatsApp Us -->
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <a
+              href="tel:+27827776255"
+              class="inline-flex items-center justify-center px-7 py-3.5 rounded-full text-sm sm:text-base font-bold text-white bg-brand-orange hover:bg-brand-orangeHover shadow-lg transition-colors"
+            >
+              <svg class="w-4 h-4 mr-2.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+              </svg>
+              <span>Call Now</span>
+            </a>
+
+            <a
+              href="https://wa.me/27827776255?text=Hi%20DYMA%20Electrical%20Solutions%2C%20I%20would%20like%20to%20enquire%20about%20your%20electrical%20services."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center px-7 py-3.5 rounded-full text-sm sm:text-base font-bold text-white border border-white/75 bg-white/5 hover:bg-white/15 backdrop-blur-sm transition-colors"
+            >
+              <svg class="w-4 h-4 mr-2.5 fill-current shrink-0" viewBox="0 0 448 512" aria-hidden="true">
+                <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+              </svg>
+              <span>WhatsApp Us</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. OUR SERVICES SECTION (5 Cards Side-by-Side on Desktop)
+    ====================================================================== -->
+    <section id="services" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Centered Section Header -->
+        <div class="text-center mb-12 space-y-2">
+          <div class="inline-flex items-center justify-center space-x-3">
+            <span class="w-12 h-[1.5px] bg-brand-orange/70"></span>
+            <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-brand-orange">OUR SERVICES</span>
+            <span class="w-12 h-[1.5px] bg-brand-orange/70"></span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-blueDeep tracking-tight">
+            Comprehensive Electrical Services
+          </h2>
+        </div>
+
+        <!-- 5 Cards Row -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+          
+          <!-- Card 1: Electrical Installations -->
+          <article class="bg-white rounded-2xl border border-gray-200/80 shadow-md hover:shadow-xl transition-shadow overflow-hidden flex flex-col">
+            <div class="h-36 overflow-hidden bg-gray-100">
+              <img
+                src="https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=600&q=80"
+                alt="Copper electrical installation cables"
+                class="w-full h-full object-cover"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x400/2526A8/FFFFFF?text=Electrical+Installations';"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col items-center text-center justify-between space-y-4">
+              <div class="space-y-2">
+                <h3 class="text-lg font-extrabold text-brand-blue leading-snug">
+                  Electrical<br />Installations
+                </h3>
+                <p class="text-xs sm:text-sm text-brand-slate leading-relaxed">
+                  Complete wiring, distribution board setups, plug points, and safe new installations for residential and commercial properties.
+                </p>
+              </div>
+              <a
+                href="https://wa.me/27827776255?text=Hi%20DYMA%20Electrical%20Solutions%2C%20I%20would%20like%20to%20enquire%20about%20your%20electrical%20services%20(Electrical%20Installations)."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center px-4 py-2 rounded-full text-xs font-semibold text-brand-orange border border-brand-orange/70 bg-transparent hover:bg-brand-orange hover:text-white transition-colors"
+              >
+                <svg class="w-3.5 h-3.5 mr-1.5 fill-current shrink-0" viewBox="0 0 448 512" aria-hidden="true">
+                  <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+                </svg>
+                <span>Enquire</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2: Electrical Repairs -->
+          <article class="bg-white rounded-2xl border border-gray-200/80 shadow-md hover:shadow-xl transition-shadow overflow-hidden flex flex-col">
+            <div class="h-36 overflow-hidden bg-gray-100">
+              <img
+                src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=600&q=80"
+                alt="Electrical wall socket repair and testing"
+                class="w-full h-full object-cover"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x400/2526A8/FFFFFF?text=Electrical+Repairs';"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col items-center text-center justify-between space-y-4">
+              <div class="space-y-2">
+                <h3 class="text-lg font-extrabold text-brand-blue leading-snug">
+                  Electrical<br />Repairs
+                </h3>
+                <p class="text-xs sm:text-sm text-brand-slate leading-relaxed">
+                  Prompt fault-finding and repairs for tripping breakers, power outages, faulty outlets, and damaged wiring to restore safety.
+                </p>
+              </div>
+              <a
+                href="https://wa.me/27827776255?text=Hi%20DYMA%20Electrical%20Solutions%2C%20I%20would%20like%20to%20enquire%20about%20your%20electrical%20services%20(Electrical%20Repairs)."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center px-4 py-2 rounded-full text-xs font-semibold text-brand-orange border border-brand-orange/70 bg-transparent hover:bg-brand-orange hover:text-white transition-colors"
+              >
+                <svg class="w-3.5 h-3.5 mr-1.5 fill-current shrink-0" viewBox="0 0 448 512" aria-hidden="true">
+                  <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+                </svg>
+                <span>Enquire</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3: Electrical Maintenance -->
+          <article class="bg-white rounded-2xl border border-gray-200/80 shadow-md hover:shadow-xl transition-shadow overflow-hidden flex flex-col">
+            <div class="h-36 overflow-hidden bg-gray-100">
+              <img
+                src="https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?auto=format&fit=crop&w=600&q=80"
+                alt="Recessed LED downlight maintenance"
+                class="w-full h-full object-cover"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x400/2526A8/FFFFFF?text=Electrical+Maintenance';"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col items-center text-center justify-between space-y-4">
+              <div class="space-y-2">
+                <h3 class="text-lg font-extrabold text-brand-blue leading-snug">
+                  Electrical<br />Maintenance
+                </h3>
+                <p class="text-xs sm:text-sm text-brand-slate leading-relaxed">
+                  Ongoing inspections, testing, and preventative upkeep to prevent unexpected breakdowns and keep your system compliant.
+                </p>
+              </div>
+              <a
+                href="https://wa.me/27827776255?text=Hi%20DYMA%20Electrical%20Solutions%2C%20I%20would%20like%20to%20enquire%20about%20your%20electrical%20services%20(Electrical%20Maintenance)."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center px-4 py-2 rounded-full text-xs font-semibold text-brand-orange border border-brand-orange/70 bg-transparent hover:bg-brand-orange hover:text-white transition-colors"
+              >
+                <svg class="w-3.5 h-3.5 mr-1.5 fill-current shrink-0" viewBox="0 0 448 512" aria-hidden="true">
+                  <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+                </svg>
+                <span>Enquire</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 4: Interior & Exterior Lighting -->
+          <article class="bg-white rounded-2xl border border-gray-200/80 shadow-md hover:shadow-xl transition-shadow overflow-hidden flex flex-col">
+            <div class="h-36 overflow-hidden bg-gray-100">
+              <img
+                src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=600&q=80"
+                alt="Architectural exterior wall lighting fixture"
+                class="w-full h-full object-cover"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x400/2526A8/FFFFFF?text=Interior+%26+Exterior+Lighting';"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col items-center text-center justify-between space-y-4">
+              <div class="space-y-2">
+                <h3 class="text-lg font-extrabold text-brand-blue leading-snug">
+                  Interior &amp;<br />Exterior Lighting
+                </h3>
+                <p class="text-xs sm:text-sm text-brand-slate leading-relaxed">
+                  Installation and upgrades of indoor LED downlights, feature fixtures, security floodlights, and outdoor garden lighting.
+                </p>
+              </div>
+              <a
+                href="https://wa.me/27827776255?text=Hi%20DYMA%20Electrical%20Solutions%2C%20I%20would%20like%20to%20enquire%20about%20your%20electrical%20services%20(Interior%20%26%20Exterior%20Lighting)."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center px-4 py-2 rounded-full text-xs font-semibold text-brand-orange border border-brand-orange/70 bg-transparent hover:bg-brand-orange hover:text-white transition-colors"
+              >
+                <svg class="w-3.5 h-3.5 mr-1.5 fill-current shrink-0" viewBox="0 0 448 512" aria-hidden="true">
+                  <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+                </svg>
+                <span>Enquire</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 5: Certificates of Compliance (COCs) -->
+          <article class="bg-white rounded-2xl border border-gray-200/80 shadow-md hover:shadow-xl transition-shadow overflow-hidden flex flex-col sm:col-span-2 lg:col-span-1">
+            <div class="h-36 overflow-hidden bg-gray-100">
+              <img
+                src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=600&q=80"
+                alt="Official Certificate of Compliance documentation"
+                class="w-full h-full object-cover"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x400/2526A8/FFFFFF?text=Certificates+of+Compliance';"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col items-center text-center justify-between space-y-4">
+              <div class="space-y-2">
+                <h3 class="text-lg font-extrabold text-brand-blue leading-snug">
+                  Certificates of<br />Compliance (COCs)
+                </h3>
+                <p class="text-xs sm:text-sm text-brand-slate leading-relaxed">
+                  Thorough safety inspections and official Certificates of Compliance for property transfers, insurance, and new installations.
+                </p>
+              </div>
+              <a
+                href="https://wa.me/27827776255?text=Hi%20DYMA%20Electrical%20Solutions%2C%20I%20would%20like%20to%20enquire%20about%20your%20electrical%20services%20(Certificates%20of%20Compliance%20-%20COCs)."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center px-4 py-2 rounded-full text-xs font-semibold text-brand-orange border border-brand-orange/70 bg-transparent hover:bg-brand-orange hover:text-white transition-colors"
+              >
+                <svg class="w-3.5 h-3.5 mr-1.5 fill-current shrink-0" viewBox="0 0 448 512" aria-hidden="true">
+                  <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+                </svg>
+                <span>Enquire</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. ABOUT US SECTION (Split Left Photo + Right Content)
+    ====================================================================== -->
+    <section id="about" class="about-geometric-bg border-t border-gray-200/70">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          
+          <!-- Left Full-Bleed Hardware Image -->
+          <div class="lg:col-span-6 relative min-h-[280px] sm:min-h-[360px] overflow-hidden">
+            <img
+              src="https://i.imgur.com/ufuF3vE.jpeg"
+              alt="Close-up of gloved hands testing and working on an electrical installation"
+              class="w-full h-full object-cover object-center"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x600/20242B/FFFFFF?text=DYMA+Electrical+Solutions';"
+            />
+          </div>
+
+          <!-- Right Content Block -->
+          <div class="lg:col-span-6 px-6 py-12 sm:px-12 lg:px-14 lg:py-16 flex flex-col justify-center space-y-5">
+            <div class="inline-flex items-center space-x-3">
+              <span class="w-4 h-[1.5px] bg-brand-orange"></span>
+              <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-brand-orange">ABOUT US</span>
+              <span class="w-12 h-[1.5px] bg-brand-orange/60"></span>
+            </div>
+
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-blueDeep tracking-tight">
+              DYMA Electrical Solutions
+            </h2>
+
+            <p class="text-base sm:text-lg text-brand-slate leading-relaxed">
+              Based in Randburg, DYMA Electrical Solutions offers a wide range of professional electrical services. We are committed to delivering high-quality workmanship and reliable solutions for homes and businesses in Gauteng.
+            </p>
+
+            <div class="pt-1">
+              <a
+                href="#contact"
+                class="inline-flex items-center px-6 py-3 rounded-full text-sm font-bold text-white bg-brand-orange hover:bg-brand-orangeHover shadow-sm transition-colors"
+              >
+                <span>Get in Touch</span>
+                <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. WHY CHOOSE US SECTION (Royal Blue Banner + Vertical Divider + 4 Orange Checks + Filament Bulb)
+    ====================================================================== -->
+    <section id="why-choose-us" class="relative bg-brand-blue text-white overflow-hidden">
+      <!-- Right-side Glowing Filament Bulb Photography -->
+      <img
+        src="https://images.unsplash.com/photo-1493612276216-ee3925520721?auto=format&fit=crop&w=1000&q=85"
+        alt="Warm glowing filament light bulb"
+        class="hidden lg:block absolute right-0 top-0 h-full w-1/3 object-cover object-center"
+        loading="lazy"
+        onerror="this.onerror=null;this.style.display='none';"
+      />
+      <!-- Diagonal Blue & Orange Overlay -->
+      <div class="absolute inset-0 why-diagonal-bg"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          
+          <!-- Left Heading Column -->
+          <div class="lg:col-span-4 space-y-3">
+            <div class="inline-flex items-center space-x-3">
+              <span class="w-4 h-[1.5px] bg-brand-orange"></span>
+              <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-brand-orange">WHY CHOOSE US</span>
+              <span class="w-12 h-[1.5px] bg-brand-orange/70"></span>
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight text-white">
+              Your Trusted Electrical<br />Partner
+            </h2>
+          </div>
+
+          <!-- Center/Right 4 Points with Thin White Vertical Divider -->
+          <div class="lg:col-span-6 lg:border-l lg:border-white/40 lg:pl-10">
+            <ul class="space-y-3.5 text-base sm:text-lg font-medium text-white">
+              <li class="flex items-center space-x-3.5">
+                <span class="w-6 h-6 rounded-full bg-brand-orange text-white flex items-center justify-center shrink-0">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </span>
+                <span>Qualified electrician.</span>
+              </li>
+
+              <li class="flex items-center space-x-3.5">
+                <span class="w-6 h-6 rounded-full bg-brand-orange text-white flex items-center justify-center shrink-0">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </span>
+                <span>Professional service.</span>
+              </li>
+
+              <li class="flex items-center space-x-3.5">
+                <span class="w-6 h-6 rounded-full bg-brand-orange text-white flex items-center justify-center shrink-0">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </span>
+                <span>A range of electrical solutions.</span>
+              </li>
+
+              <li class="flex items-center space-x-3.5">
+                <span class="w-6 h-6 rounded-full bg-brand-orange text-white flex items-center justify-center shrink-0">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </span>
+                <span>Direct customer communication.</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5B. GOOGLE REVIEWS & RATING SECTION
+    ====================================================================== -->
+    <section id="reviews" class="py-12 sm:py-16 bg-brand-surface border-b border-gray-200/70">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-2xl border border-gray-200/80 shadow-sm p-8 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+          
+          <div class="flex flex-col sm:flex-row items-center gap-5">
+            <!-- Official Google Logo -->
+            <div class="w-16 h-16 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-center shrink-0 shadow-sm">
+              <svg class="w-9 h-9" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-label="Google Logo" role="img">
+                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+                <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+              </svg>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="inline-flex items-center space-x-3 justify-center md:justify-start">
+                <span class="w-4 h-[1.5px] bg-brand-orange hidden sm:inline-block"></span>
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-orange">GOOGLE REVIEWS</span>
+                <span class="w-8 h-[1.5px] bg-brand-orange/70 hidden sm:inline-block"></span>
+              </div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-blueDeep tracking-tight">
+                Rate Us on Google Maps
+              </h2>
+              <p class="text-sm sm:text-base text-brand-slate max-w-lg">
+                Have we recently completed electrical work for your home or business? We would greatly appreciate your honest review and rating on Google.
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="https://maps.app.goo.gl/2AaKhotyjDuKwqx8A?g_st=ic"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center px-7 py-3.5 rounded-full text-sm sm:text-base font-bold text-white bg-brand-orange hover:bg-brand-orangeHover shadow-sm transition-colors shrink-0"
+          >
+            <span>Leave a Review</span>
+            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. CONTACT US SECTION (Left Details + Orange Divider + Right Form Card)
+    ====================================================================== -->
+    <section id="contact" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          
+          <!-- Left Contact Info Column with Vertical Orange Line on Desktop -->
+          <div class="lg:col-span-5 lg:pr-8 lg:border-r-[1.5px] lg:border-brand-orange/70 space-y-6">
+            <div class="space-y-3">
+              <div class="inline-flex items-center space-x-3">
+                <span class="w-4 h-[1.5px] bg-brand-orange"></span>
+                <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-brand-orange">CONTACT US</span>
+                <span class="w-12 h-[1.5px] bg-brand-orange/70"></span>
+              </div>
+              <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-charcoal tracking-tight">
+                Get in Touch Today
+              </h2>
+              <p class="text-sm sm:text-base text-brand-slate leading-relaxed">
+                For enquiries, quotes or more information about our electrical services, contact DYMA Electrical Solutions today.
+              </p>
+            </div>
+
+            <!-- Contact List with Orange Icons -->
+            <ul class="space-y-4 pt-1">
+              <li>
+                <a href="tel:+27827776255" class="inline-flex items-center space-x-3.5 text-brand-charcoal hover:text-brand-blue transition-colors">
+                  <span class="w-7 h-7 rounded-lg bg-brand-orange/10 text-brand-orange flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+                    </svg>
+                  </span>
+                  <span class="text-base font-bold">082 777 6255</span>
+                </a>
+              </li>
+
+              <li>
+                <a href="mailto:dymaelectricalsolutions@gmail.com" class="inline-flex items-center space-x-3.5 text-brand-charcoal hover:text-brand-blue transition-colors break-all">
+                  <span class="w-7 h-7 rounded-lg bg-brand-orange/10 text-brand-orange flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                    </svg>
+                  </span>
+                  <span class="text-sm sm:text-base font-bold">dymaelectricalsolutions@gmail.com</span>
+                </a>
+              </li>
+
+              <li class="flex items-center space-x-3.5 text-brand-charcoal">
+                <span class="w-7 h-7 rounded-lg bg-brand-orange/10 text-brand-orange flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/>
+                  </svg>
+                </span>
+                <span class="text-sm sm:text-base font-semibold">Randburg, Gauteng, South Africa</span>
+              </li>
+            </ul>
+
+            <!-- Follow us on Facebook Link -->
+            <div class="pt-2">
+              <a
+                href="https://www.facebook.com/share/1MbYzNQXhh/?mibextid=wwXIfr"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center space-x-3 group"
+              >
+                <span class="w-8 h-8 rounded-full bg-[#1877F2] text-white flex items-center justify-center shadow-sm">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M15.12 5.32H17V2.14A26.11 26.11 0 0014.26 2c-2.72 0-4.58 1.66-4.58 4.7v2.62H6.61v3.56h3.07V22h3.68v-9.12h3.06l.46-3.56h-3.52V7.05c0-1.05.29-1.73 1.76-1.73z"/>
+                  </svg>
+                </span>
+                <span class="text-sm sm:text-base font-bold text-brand-blue underline underline-offset-4 group-hover:text-brand-orange transition-colors">
+                  Follow us on Facebook
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Form Card -->
+          <div class="lg:col-span-7">
+            <div class="bg-[#F2F4F8] rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-sm">
+              <h3 class="text-xl sm:text-2xl font-extrabold text-brand-charcoal mb-5">
+                Send Us an Enquiry
+              </h3>
+
+              <!-- Validation Error Banner -->
+              <div id="form-error-banner" role="alert" class="hidden mb-4 p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-800 text-xs sm:text-sm">
+                <p class="font-bold">Please complete the required fields:</p>
+                <ul id="form-error-list" class="list-disc list-inside mt-1"></ul>
+              </div>
+
+              <form
+                id="enquiry-form"
+                action="https://formsubmit.co/dymaelectricalsolutions@gmail.com"
+                method="POST"
+                novalidate
+                class="space-y-4"
+              >
+                <input type="hidden" name="_subject" value="New Website Enquiry - DYMA Electrical Solutions" />
+                <input type="hidden" name="_template" value="table" />
+                <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
+
+                <!-- Row 1: Your Name & Your Email -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="full-name" class="sr-only">Your Name *</label>
+                    <input
+                      type="text"
+                      id="full-name"
+                      name="Full Name"
+                      required
+                      minlength="2"
+                      placeholder="Your Name *"
+                      class="w-full px-4 py-3 rounded-lg bg-white border border-gray-200 text-sm text-brand-charcoal placeholder-gray-500 focus:border-brand-blue transition-colors"
+                    />
+                    <p id="error-name" class="hidden mt-1 text-xs text-red-600">Please enter your name.</p>
+                  </div>
+
+                  <div>
+                    <label for="email-address" class="sr-only">Your Email *</label>
+                    <input
+                      type="email"
+                      id="email-address"
+                      name="Email"
+                      required
+                      placeholder="Your Email *"
+                      class="w-full px-4 py-3 rounded-lg bg-white border border-gray-200 text-sm text-brand-charcoal placeholder-gray-500 focus:border-brand-blue transition-colors"
+                    />
+                    <p id="error-email" class="hidden mt-1 text-xs text-red-600">Please enter a valid email address.</p>
+                  </div>
+                </div>
+
+                <!-- Row 2: Your Phone Number & Service of Interest -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="phone-number" class="sr-only">Your Phone Number *</label>
+                    <input
+                      type="tel"
+                      id="phone-number"
+                      name="Phone Number"
+                      required
+                      placeholder="Your Phone Number *"
+                      class="w-full px-4 py-3 rounded-lg bg-white border border-gray-200 text-sm text-brand-charcoal placeholder-gray-500 focus:border-brand-blue transition-colors"
+                    />
+                    <p id="error-phone" class="hidden mt-1 text-xs text-red-600">Please enter a valid phone number.</p>
+                  </div>
+
+                  <div>
+                    <label for="service-type" class="sr-only">Service of Interest</label>
+                    <select
+                      id="service-type"
+                      name="Service of Interest"
+                      class="w-full px-4 py-3 rounded-lg bg-white border border-gray-200 text-sm text-brand-charcoal focus:border-brand-blue transition-colors"
+                    >
+                      <option value="General Electrical Enquiry">Service of Interest</option>
+                      <option value="Electrical Installations">Electrical Installations</option>
+                      <option value="Electrical Repairs">Electrical Repairs</option>
+                      <option value="Electrical Maintenance">Electrical Maintenance</option>
+                      <option value="Interior & Exterior Lighting">Interior &amp; Exterior Lighting</option>
+                      <option value="Certificates of Compliance (COCs)">Certificates of Compliance (COCs)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Row 3: Your Message -->
+                <div>
+                  <label for="message" class="sr-only">Your Message *</label>
+                  <textarea
+                    id="message"
+                    name="Message"
+                    rows="3"
+                    required
+                    minlength="8"
+                    placeholder="Your Message *"
+                    class="w-full px-4 py-3 rounded-lg bg-white border border-gray-200 text-sm text-brand-charcoal placeholder-gray-500 focus:border-brand-blue transition-colors resize-y"
+                  ></textarea>
+                  <p id="error-message" class="hidden mt-1 text-xs text-red-600">Please enter a brief message describing your enquiry.</p>
+                </div>
+
+                <!-- Full-Width Orange Send Message Button -->
+                <button
+                  type="submit"
+                  id="submit-btn"
+                  class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-lg text-sm sm:text-base font-bold text-white bg-brand-orange hover:bg-brand-orangeHover shadow-sm transition-colors cursor-pointer"
+                >
+                  <svg class="w-4 h-4 mr-2 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                  </svg>
+                  <span>Send Message</span>
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       7. FOOTER (Deep Navy/Charcoal + White DYMA Logo + Quick Links + Services + Contact + Facebook Circle)
+  ====================================================================== -->
+  <footer class="bg-brand-footerDark text-white pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 pb-12 border-b border-brand-orange/60">
+        
+        <!-- White DYMA Logo Lockup -->
+        <div class="lg:col-span-3">
+          <a href="#home" class="inline-block" aria-label="DYMA Electrical Solutions">
+            <svg class="h-12 w-auto" viewBox="0 0 360 122" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DYMA Electrical Solutions Logo">
+              <path d="M12 14H46C72.5 14 89 29.8 89 53C89 76.2 72.5 92 46 92H12V14ZM33.5 31.5V74.5H45.2C59.5 74.5 67.2 66.2 67.2 53C67.2 39.8 59.5 31.5 45.2 31.5H33.5Z" fill="#FFFFFF"/>
+              <path d="M92 14H116.5L131.5 41.5L120.5 60.5L92 14Z" fill="#FFFFFF"/>
+              <path d="M171 14H146.5L131.5 41.5L141.5 57.5L171 14Z" fill="#FFFFFF"/>
+              <path d="M137.5 23L106.5 64.5H127L117.5 103L153 56.5H131.5L137.5 23Z" fill="#F26A16"/>
+              <path d="M178 14H201.5L221 53.5L240.5 14H264V92H243V46.5L226.5 79.5H215.5L199 46.5V92H178V14Z" fill="#FFFFFF"/>
+              <path d="M303.5 14H324.5L354 92H331.5L325.8 75.5H302.2L296.5 92H274L303.5 14ZM307.6 58.8H320.4L314 39.2L307.6 58.8Z" fill="#FFFFFF"/>
+              <text x="12" y="114" fill="#FFFFFF" font-family="Outfit, sans-serif" font-weight="700" font-size="22.8" letter-spacing="4.6">Electrical Solutions</text>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="text-sm font-bold text-white">Quick Links</h4>
+          <ul class="space-y-2 text-xs sm:text-sm text-gray-300">
+            <li><a href="#home" class="hover:text-brand-orange transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-brand-orange transition-colors">About</a></li>
+            <li><a href="#services" class="hover:text-brand-orange transition-colors">Services</a></li>
+            <li><a href="#why-choose-us" class="hover:text-brand-orange transition-colors">Why Choose Us</a></li>
+            <li><a href="#contact" class="hover:text-brand-orange transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Our Services -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="text-sm font-bold text-white">Our Services</h4>
+          <ul class="space-y-2 text-xs sm:text-sm text-gray-300">
+            <li><a href="#services" class="hover:text-brand-orange transition-colors">Electrical Installations</a></li>
+            <li><a href="#services" class="hover:text-brand-orange transition-colors">Electrical Repairs</a></li>
+            <li><a href="#services" class="hover:text-brand-orange transition-colors">Electrical Maintenance</a></li>
+            <li><a href="#services" class="hover:text-brand-orange transition-colors">Interior &amp; Exterior Lighting</a></li>
+            <li><a href="#services" class="hover:text-brand-orange transition-colors">Certificates of Compliance (COCs)</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details + Facebook Circle -->
+        <div class="lg:col-span-4 flex items-start justify-between gap-4">
+          <div class="space-y-3">
+            <h4 class="text-sm font-bold text-white">Contact Details</h4>
+            <ul class="space-y-2.5 text-xs sm:text-sm text-gray-300">
+              <li>
+                <a href="tel:+27827776255" class="inline-flex items-center space-x-2.5 hover:text-white transition-colors">
+                  <svg class="w-3.5 h-3.5 text-brand-orange fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+                  </svg>
+                  <span>082 777 6255</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:dymaelectricalsolutions@gmail.com" class="inline-flex items-center space-x-2.5 hover:text-white transition-colors break-all">
+                  <svg class="w-3.5 h-3.5 text-brand-orange fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                  </svg>
+                  <span>dymaelectricalsolutions@gmail.com</span>
+                </a>
+              </li>
+              <li class="flex items-center space-x-2.5">
+                <svg class="w-3.5 h-3.5 text-brand-orange fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/>
+                </svg>
+                <span>Randburg, Gauteng, South Africa</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Circular Blue Facebook Button -->
+          <a
+            href="https://www.facebook.com/share/1MbYzNQXhh/?mibextid=wwXIfr"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-10 h-10 rounded-full bg-[#1877F2] hover:opacity-90 text-white flex items-center justify-center shrink-0 transition-opacity"
+            aria-label="Follow DYMA Electrical Solutions on Facebook"
+          >
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M15.12 5.32H17V2.14A26.11 26.11 0 0014.26 2c-2.72 0-4.58 1.66-4.58 4.7v2.62H6.61v3.56h3.07V22h3.68v-9.12h3.06l.46-3.56h-3.52V7.05c0-1.05.29-1.73 1.76-1.73z"/>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Copyright Line -->
+      <div class="pt-6 text-xs text-gray-400">
+        <p>&copy; <span id="current-year"></span> DYMA Electrical Solutions. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       JAVASCRIPT: MOBILE MENU, ACTIVE NAV HIGHLIGHT & FORM VALIDATION
+  ====================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Dynamic year
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // Mobile 3-line menu toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function toggleMobileMenu(forceClose = false) {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        const shouldOpen = forceClose ? false : !isOpen;
+
+        if (shouldOpen) {
+          mobileMenu.classList.remove('hidden');
+          iconOpen.classList.add('hidden');
+          iconClose.classList.remove('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'true');
+        } else {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        }
+      }
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
+      }
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => toggleMobileMenu(true));
+      });
+
+      // Active navigation underline on click
+      const navLinks = document.querySelectorAll('.nav-link');
+      navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.forEach(l => {
+            l.classList.remove('font-semibold', 'text-brand-blue', 'border-b-2', 'border-brand-orange');
+            l.classList.add('font-medium', 'text-brand-charcoal');
+          });
+          link.classList.remove('font-medium', 'text-brand-charcoal');
+          link.classList.add('font-semibold', 'text-brand-blue', 'border-b-2', 'border-brand-orange');
+        });
+      });
+
+      // Genuine Contact Form Validation & Submission
+      const form = document.getElementById('enquiry-form');
+      const errorBanner = document.getElementById('form-error-banner');
+      const errorList = document.getElementById('form-error-list');
+      const submitBtn = document.getElementById('submit-btn');
+
+      const fields = {
+        name: {
+          input: document.getElementById('full-name'),
+          errorEl: document.getElementById('error-name'),
+          label: 'Your Name',
+          validate: (val) => val.trim().length >= 2
+        },
+        email: {
+          input: document.getElementById('email-address'),
+          errorEl: document.getElementById('error-email'),
+          label: 'Your Email',
+          validate: (val) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val.trim())
+        },
+        phone: {
+          input: document.getElementById('phone-number'),
+          errorEl: document.getElementById('error-phone'),
+          label: 'Your Phone Number',
+          validate: (val) => {
+            const digits = val.replace(/[\s\-()+]/g, '');
+            return digits.length >= 9 && digits.length <= 15 && /^[0-9]+$/.test(digits);
+          }
+        },
+        message: {
+          input: document.getElementById('message'),
+          errorEl: document.getElementById('error-message'),
+          label: 'Your Message',
+          validate: (val) => val.trim().length >= 8
+        }
+      };
+
+      Object.values(fields).forEach(field => {
+        field.input.addEventListener('input', () => {
+          if (field.validate(field.input.value)) {
+            field.errorEl.classList.add('hidden');
+            field.input.classList.remove('border-red-500');
+          }
+        });
+      });
+
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          const errors = [];
+
+          Object.values(fields).forEach(field => {
+            if (!field.validate(field.input.value)) {
+              field.errorEl.classList.remove('hidden');
+              field.input.classList.add('border-red-500');
+              errors.push(field.label);
+            } else {
+              field.errorEl.classList.add('hidden');
+              field.input.classList.remove('border-red-500');
+            }
+          });
+
+          if (errors.length > 0) {
+            e.preventDefault();
+            errorList.innerHTML = errors.map(err => `<li>${err}</li>`).join('');
+            errorBanner.classList.remove('hidden');
+          } else {
+            errorBanner.classList.add('hidden');
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span>Sending Message...</span>';
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
